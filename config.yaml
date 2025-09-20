@@ -1,0 +1,27 @@
+# Cấu hình database
+database:
+  host: localhost
+  port: 5432
+  dbname: your_database_name
+  user: your_username
+  password: your_password
+  load_mode: replace # Có thể là 'replace', 'append' hoặc 'fail'
+
+# Cấu hình thư mục
+directories:
+  input: ./data/input
+  archive: ./data/archive
+  error: ./data/error
+
+# Cấu hình file
+files:
+  pattern: "*.csv" # Pattern để tìm file CSV
+
+# Cấu hình scheduler (cho chế độ daemon)
+scheduler:
+  poll_interval: 300 # Thời gian chờ giữa các lần chạy (giây)
+
+# Cấu hình logging
+logging:
+  level: INFO
+  file: etl_pipeline.log
